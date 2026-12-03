@@ -6,7 +6,7 @@ A mesma interface do arquivo HTML (Painel, Cadastro, Buyer, Investimentos), agor
 
 | Parte | Onde roda | O que faz |
 |---|---|---|
-| `public/` | Navegador (Vercel serve os arquivos) | A interface de sempre. `js/01` a `js/06` são os blocos do arquivo HTML; `js/07-nuvem.js` faz login, carrega e salva na conta e chama os agentes |
+| `public/` | Navegador (Vercel serve os arquivos) | A interface de sempre. `js/01` a `js/06` são os blocos do arquivo HTML; `js/07-nuvem.js` faz login, carrega e salva na conta e chama os agentes; `js/08-v01.js` e `css/v01.css` são a versão 01 (gerados das fontes `assessor/fonte-v01` do projeto, sem a trava de PIN, que no app é o login) |
 | `api/agente.js` | Servidor (função do Vercel) | Agentes Investidor e Buyer. Confere o login, o limite do plano e chama o Claude com a chave que só o servidor conhece |
 | `api/config.js` | Servidor | Entrega ao navegador o endereço e a chave pública do Supabase |
 | `supabase/migrations/0001_inicial.sql` | Supabase | Tabelas, segurança por pessoa (RLS), backup automático e pasta de anexos |
