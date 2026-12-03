@@ -1,6 +1,6 @@
 {
   "name": "assessor-financeiro-web",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": true,
   "type": "module",
   "description": "Assessor Financeiro como app web: login, banco na nuvem (Supabase) e agentes de IA no servidor",
